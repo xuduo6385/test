@@ -1,0 +1,16 @@
+# 排班软件依赖
+
+# GUI框架
+PyQt5>=5.15.0
+
+# Excel导出
+openpyxl>=3.0.0
+
+# PDF导出（可选）
+reportlab>=3.6.0
+
+# 中国节假日（可选，软件已内置2025-2026年数据）
+chinese-calendar>=1.6.0
+
+# 打包工具
+pyinstaller>=5.0.0
